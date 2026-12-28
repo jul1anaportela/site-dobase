@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f2f1ef">
+<title>dō Base — Em construção</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Khand:wght@300;500;600&display=swap">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,700&display=swap">
+<style>
+:root{--red:#983530;--red-dark:#772923;--ink:#171615;--muted:#6f6c67;--line:#dedbd6;--soft:#f2f1ef;
+--display:"Khand","Arial Narrow",sans-serif;--body:"Satoshi",system-ui,sans-serif;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;overflow-x:hidden;color:var(--ink);font:400 15px/1.6 var(--body);
+background:radial-gradient(70% 90% at 90% 0%,rgba(217,167,163,.5),transparent 65%),radial-gradient(60% 80% at 0% 100%,rgba(217,167,163,.22),transparent 70%),var(--soft)}
+header,main,footer{width:100%;max-width:1180px;margin:0 auto;padding:24px 28px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;font:600 28px var(--display)}
+.mark{width:34px;height:34px;display:grid;place-items:center;background:#000;color:#fff;border-radius:50%;font:500 17px var(--display)}
+main{flex:1;display:flex;flex-direction:column;justify-content:center}
+.status{color:var(--red);font-weight:700;font-size:13px;letter-spacing:.04em;position:relative}
+h1{position:relative;font:300 clamp(64px,12vw,148px)/.9 var(--display);letter-spacing:-.02em;margin:14px 0 24px}
+h1 b{display:block;font-weight:600}
+p{position:relative;max-width:500px;margin:0;color:var(--muted);font-weight:300;font-size:17px}
+.btn{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:14px;border-radius:999px;padding:7px 7px 7px 24px;background:#000;color:#fff;text-decoration:none;font-weight:700;font-size:13px}
+.btn span{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.16);transition:transform .45s var(--ease)}
+.btn:hover span{transform:rotate(-45deg)}
+.pill{display:grid;grid-template-columns:repeat(4,1fr);position:relative;gap:32px;margin:40px 0;max-width:720px}
+.pill::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent 0 calc(25% - 24px),var(--line) 0 calc(25% + 8px),transparent 0 calc(50% - 16px),var(--line) 0 calc(50% + 16px),transparent 0 calc(75% - 8px),var(--line) 0 calc(75% + 24px),transparent 0);transform-origin:left;transition:transform 1.8s var(--ease) .3s}
+.js .pill::before{transform:scaleX(0)}.js .pill.in::before{transform:none}
+.pl{position:relative;aspect-ratio:1;border-radius:50%;border:1px solid #bdb8b0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;transition:border-color .45s}
+.pl svg{position:absolute;inset:-1px;width:calc(100% + 2px);height:calc(100% + 2px);transform:rotate(-90deg);overflow:visible;pointer-events:none}
+.pl circle{fill:none;stroke:var(--red);stroke-width:.55;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1s cubic-bezier(.65,0,.35,1)}
+.pl:hover circle{stroke-dashoffset:0;transition-duration:1.8s}
+.js .pl{opacity:0;transform:translateY(44px) scale(.7)}
+.js .pill.in .pl{opacity:1;transform:none;transition:opacity .9s var(--ease) calc(var(--i)*.14s),transform 1.1s cubic-bezier(.34,1.56,.64,1) calc(var(--i)*.14s),border-color .45s}
+.pl b{font:600 26px var(--display)}.pl small{font-size:12px;opacity:.7;line-height:1.3}
+@media(max-width:700px){.pill{grid-template-columns:repeat(2,1fr);gap:18px;max-width:360px}.pill::before{display:none}}
+:focus-visible{outline:3px solid #c77a72;outline-offset:3px}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(prefers-reduced-motion:reduce){*,::before{animation:none!important;transition:none!important}.js .pl{opacity:1!important;transform:none!important}.js .pill::before{transform:none!important}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="mark" aria-hidden="true">道</span>dō Base</div></header>
+<main>
+  <div class="status">Site em construção</div>
+  <h1>Build your <b>way.</b></h1>
+  <p>Estamos preparando um novo espaço digital para você. Em breve, ele estará no ar.</p>
+  <div class="pill">
+    <div class="pl" style="--i:0"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.7" pathLength="1"/></svg><b>GYM</b><small>Força e condicionamento</small></div>
+    <div class="pl" style="--i:1"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.7" pathLength="1"/></svg><b>COMBAT</b><small>Técnica e disciplina</small></div>
+    <div class="pl" style="--i:2"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.7" pathLength="1"/></svg><b>FLOW</b><small>Consciência e equilíbrio</small></div>
+    <div class="pl" style="--i:3"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49.7" pathLength="1"/></svg><b>PULSE</b><small>Movimento e intensidade</small></div>
+  </div>
+  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Avenida+13%2C+18%2C+Cohab+Anil%2C+S%C3%A3o+Lu%C3%ADs+MA" target="_blank" rel="noopener">Como chegar <span aria-hidden="true">→</span></a>
+</main>
+<footer><span>Avenida 13, nº 18, Cohab Anil, São Luís/MA</span><span>CEP 65050-700</span></footer>
+<script>
+document.documentElement.classList.add('js');
+const eixos=document.querySelector('.pill');
+new IntersectionObserver((es,io)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.disconnect()}}),{threshold:.15}).observe(eixos);
+</script>
+</body>
+</html>
